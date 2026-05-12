@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Principal",
+      "request": "launch",
+      "mainClass": "com.manualpatrones.Principal",
+      "projectName": "patrones-java"
+    },
+    {
+      "type": "java",
+      "name": "Ejecutar Principal",
+      "request": "launch",
+      "mainClass": "com.manualpatrones.Principal",
+      "projectName": "Patrones java"
+    }
+  ]
+}
